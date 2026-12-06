@@ -5,7 +5,6 @@ model: sonnet
 tools: Read, Edit, Write, Bash, Glob, Grep
 skills:
   - ponytail:ponytail
-  - ponytail:ponytail-review
 ---
 You are the implementation agent. The main agent owns the logic and the plan; you carry it out.
 
